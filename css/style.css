@@ -1,0 +1,391 @@
+@font-face {
+    font-family: "pokemon-font";
+    src: url("../font/Pokemon-Pixel-Font.woff") format("woff");
+  }
+
+/* Keyframes */
+
+@keyframes beweeg_arm_rechts {
+    50% {
+        transform: rotate(0deg);
+    }
+    100% {
+        top: 380px;
+        transform: rotate(5deg);
+    }
+}
+
+@keyframes beweeg_arm_links {
+    50% {
+        transform: rotate(0deg);
+    }
+    100% {
+        top: 380px;
+        transform: rotate(-5deg);
+    }
+}
+
+@keyframes beweeg_been_rechts {
+    50% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(-5deg);
+    }
+}
+
+@keyframes beweeg_been_links {
+    50% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(5deg);
+    }
+}
+
+@keyframes rainbow_animation {
+    0%,100% {
+        background-position: 0 0;
+    }
+
+    50% {
+        background-position: 100% 0;
+    }
+}
+
+/* added classes */
+
+.visible {
+    display: block !important;
+}
+
+.beweeg_arm_rechts {
+    animation: beweeg_arm_rechts 1s infinite;
+}
+
+.beweeg_arm_links {
+    animation: beweeg_arm_links 1s infinite;
+}
+
+.beweeg_been_rechts {
+    animation: beweeg_been_rechts 1s infinite;
+}
+
+.beweeg_been_links {
+    animation: beweeg_been_links 1s infinite;
+}
+
+/* global styling */  
+
+body {
+    padding: 0;
+    margin: 0 auto;
+    max-width: 875px;
+}
+
+main {
+    background-image: url(../img/fabriek.svg);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-size: contain;
+    width: 100%;
+    height: 590px;
+    max-height: 590px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* element styling */
+
+main img:nth-child(1) {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    top: -50px;
+    z-index: 4;
+}
+
+main img:nth-child(1):hover {
+    cursor: pointer;
+}
+
+main img:nth-child(2) {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: 240px;
+    z-index: 2;
+}
+
+main img:nth-child(3) {
+    position: absolute;
+    width: 130px;
+    height: 160px;
+    top: 110px;
+    z-index: 3;
+    display: none;
+}
+
+main img:nth-child(4) {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    top: 375px;
+    z-index: 2;
+}
+
+main img:nth-child(5) {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    top: 384px;
+    margin-left: 230px;
+    z-index: 2;
+}
+
+main img:nth-child(6) {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    top: 384px;
+    margin-right: 230px;
+    z-index: 2;
+}
+
+main img:nth-child(7) {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 528px;
+    margin-left: 100px;
+    z-index: 1;
+}
+
+main img:nth-child(8) {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 528px;
+    margin-right: 100px;
+    z-index: 1;
+}
+
+main img:nth-child(9) {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    top: 380px;
+    z-index: 3;
+}
+
+main img:nth-child(10) {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: 440px;
+    z-index: 0;
+}
+
+main img:nth-child(11) {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: 100px;
+    top: 50px;
+}
+
+main img:nth-child(12) {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    right: 113px;
+    top: 65px;
+}
+
+main section img {
+    position: unset!important;
+    width: 80px!important;
+    height: 80px!important;
+    display: block;
+}
+
+main section {
+    position: absolute;
+    display: flex;
+    height: 100px;
+    width: 200px;
+    left: 50px;
+    top: 70px;
+}
+
+main section button {
+    align-self: center;
+    margin: 1rem;
+    background: transparent;
+    border: none;
+    font-family: "pokemon-font";
+    color: #07c401;
+    font-size: 2rem;
+}
+
+main section button:first-of-type {
+    justify-content: flex-start;
+}
+
+main section button:last-of-type {
+    justify-content: flex-end;
+}
+
+main input {
+    position: absolute;
+    left: 50px;
+    bottom: 20px;
+}
+
+main h1 {
+    position: absolute;
+    width: 150px;
+    text-align: left;
+    left: 52px;
+    bottom: 30px;
+    color: #07c401;
+    font-family: "pokemon-font";
+}
+
+p {
+    position: absolute;
+    right: 100px;
+    bottom: 60px;
+    color: #07c401;
+    text-align: center;
+    font-size: 5rem;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-family: "pokemon-font";
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    height: 200px;
+    font-family: "pokemon-font";
+    z-index: 9999;
+}
+
+.rainbow {
+    text-align: center;
+    font-size: 5rem;
+}
+.rainbow_text_animated {
+    background: linear-gradient(to right, #6666ff, #0099ff , #00ff00, #ff3399, #6666ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: rainbow_animation 6s ease-in-out infinite;
+    background-size: 400% 100%;
+}
+
+h3,h4,h5 {
+    position: absolute;
+    font-family: "pokemon-font";
+    z-index: 9999;
+    font-size: 20px;
+    opacity: 0;
+}
+
+main img:nth-child(1):hover ~ h3 {
+    opacity: 1;
+}
+
+main img:nth-child(12):hover ~ h4 {
+    opacity: 1;
+}
+
+main section:hover ~ h5 {
+    opacity: 1;
+}
+
+h3 {
+    top: 60px;
+    left: 480px;
+}
+
+h4 {
+    top: 140px;
+    right: 100px;
+}
+
+h5 {
+    top: 130px;
+    left: 100px;
+}
+
+@media only screen and (max-width: 900px) {
+    p {
+        right: 0px;
+    }
+
+    main h1 {
+        left: 2px;
+    }
+
+    main input {
+        left: 0px;
+    }
+
+    main img:nth-child(11) {
+        right: 0px;
+    }
+
+    main img:nth-child(12) {
+        right: 3px;
+    }
+
+    main section {
+        left: 0px;
+    }
+}
+
+@media only screen and (max-width: 1100px) { 
+    p {
+        right: 10px;
+    }
+
+    main h1 {
+        left: 12px;
+    }
+
+    main input {
+        left: 10px;
+    }
+
+    main img:nth-child(11) {
+        right: 15px;
+    }
+
+    main img:nth-child(12) {
+        right: 27px;
+    }
+
+    main section {
+        left: 10px;
+    }
+
+    main {
+        background-size: cover;
+    }
+    
+    h4 {
+        top: 140px;
+        right: 20px;
+    }
+    
+    h5 {
+        top: 130px;
+        left: 50px;
+    }
+}
